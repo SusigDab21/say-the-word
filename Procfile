@@ -1,0 +1,1 @@
+web: gunicorn say_the_word:app
